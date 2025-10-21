@@ -1,0 +1,8 @@
+@media (max-width: 768px) {
+  section .image-profile img {
+    height: 180px;
+  }
+  .social-item {
+    font-size: 1.1rem;
+  }
+}
